@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScriptKit — most of what you film flops.</title>
+<meta name="description" content="A free toolkit that catches dead-on-arrival short-form scripts before the camera turns on. Six small files. Drops into Claude, GPT, Ollama, or whatever you’re already using.">
+<meta property="og:title" content="ScriptKit — most of what you film flops.">
+<meta property="og:description" content="Free toolkit that catches dead scripts before you film them. Drops into any LLM in 10 minutes.">
+<meta property="og:image" content="/og-image.svg?v=202605181117">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg?v=202605181117" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css?v=202605181117">
+</head>
+<body>
+
+<nav class="topnav">
+  <a href="/" class="brand"><span class="brand-dot"></span>scriptkit</a>
+  <div class="topnav-right">
+    <a href="/course" class="topnav-link">free course</a>
+    <a href="#footer-cta" class="btn btn-mini">get the kit</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <p class="eyebrow">free · 13&hairsp;kb · works with any LLM</p>
+    <h1>Most of what you film flops.</h1>
+    <p class="lede">
+      ScriptKit catches dead scripts before you film them. Six small files. Works with any LLM.
+    </p>
+
+    <!-- The killer demo, inline. Pure HTML, no JS. Sits above the form so the proof precedes the ask. -->
+    <pre class="repl" aria-label="Code example showing the anti-hook validator in action"><span class="prompt">&gt;&gt;&gt;</span> <span class="ret">from anti_hook import is_anti_hook</span>
+<span class="prompt">&gt;&gt;&gt;</span> <span class="ret">is_anti_hook(</span><span class="string">"Stick around till the end of this!"</span><span class="ret">)</span>
+<span class="ret">(</span><span class="bool">True</span><span class="ret">, </span><span class="string">'delays the value; audience tunes out'</span><span class="ret">)</span>
+
+<span class="prompt">&gt;&gt;&gt;</span> <span class="ret">is_anti_hook(</span><span class="string">"Apple keeps 87% of customers"</span><span class="ret">)</span>
+<span class="ret">(</span><span class="bool">False</span><span class="ret">, None)</span></pre>
+
+    <form class="optin" method="post" action="/opt-in" autocomplete="on" novalidate>
+      <input type="hidden" name="source" value="hero">
+      <label for="email-hero" class="field-label">Your email</label>
+      <input id="email-hero" type="email" name="email" required placeholder="you@email.com"
+             autocomplete="email" inputmode="email" spellcheck="false"
+             aria-label="email">
+      <button type="submit" class="btn btn-primary">Send me the kit</button>
+      <p class="form-reassurance">No spam. Unsubscribe one click.</p>
+    </form>
+
+    <p class="microcopy">
+      One email. 5-day walkthrough. Unsubscribe one click. <a href="/privacy">Privacy</a>. &nbsp;Or <a href="/course">read the free course first</a>.
+    </p>
+  </section>
+
+  <!-- ========== SECTION 2 — "This isn't just you" ========== -->
+  <section class="voc">
+    <h2>This isn&rsquo;t just you.</h2>
+    <p class="intro">A week of pulled-from-public-Reddit creator quotes. Not testimonials &mdash; just other people in the same place you are.</p>
+
+    <blockquote>
+      &ldquo;I used to batch-create content on Sundays and loved it. Now Sunday mornings give me actual panic attacks.&rdquo;
+      <cite>r/ContentCreation</cite>
+    </blockquote>
+
+    <blockquote>
+      &ldquo;Having 50 video ideas but zero motivation to film any of them.&rdquo;
+      <cite>r/NewTubers</cite>
+    </blockquote>
+
+    <blockquote>
+      &ldquo;I post three times a week because that&rsquo;s what I committed to, even though I haven&rsquo;t had a genuine idea in weeks.&rdquo;
+      <cite>r/ContentCreation</cite>
+    </blockquote>
+
+    <blockquote>
+      &ldquo;I took two weeks off, and my reach dropped 60%. Now I&rsquo;m terrified to ever take a break again.&rdquo;
+      <cite>r/ContentCreation</cite>
+    </blockquote>
+
+    <p class="close">ScriptKit doesn&rsquo;t fix burnout. But it cuts the part that causes it: filming scripts that were never going to work.</p>
+  </section>
+
+  <!-- ========== SECTION 3 — "What changes this week" ========== -->
+  <section class="promise">
+    <h2>What changes this week.</h2>
+    <div class="grid">
+      <article>
+        <h3>Your hook earns the watch.</h3>
+        <p>Run any line through one function. If it&rsquo;ll get scrolled, you find out before you film &mdash; with the reason it&rsquo;ll flop and a prompt to rewrite it.</p>
+      </article>
+      <article>
+        <h3>You stop guessing what to post.</h3>
+        <p>Tell it your monthly revenue plus business type. Get back the exact mix of awareness, trust, and conversion content to ship next. Math, not vibes.</p>
+      </article>
+      <article>
+        <h3>Your 2 best old posts surface themselves.</h3>
+        <p>Scoring function reads saves and shares &mdash; not views. Tells you which past clip to recirculate this month and which 200 to leave buried.</p>
+      </article>
+      <article>
+        <h3>Your CTAs stop sounding like ads.</h3>
+        <p>Templates by funnel stage. Top of funnel: no CTA at all. Bottom: a free-thing route, never &ldquo;buy now&rdquo;.</p>
+      </article>
+      <article>
+        <h3>Filming day costs half as much.</h3>
+        <p>Scripts get pre-validated. The ones that would have flopped never make it onto the shot list. Film 30, ship 30 &mdash; not 10 out of 30.</p>
+      </article>
+      <article>
+        <h3>The system runs without you.</h3>
+        <p>Six Python files. Drop into the agent you&rsquo;re already building. Or use them by hand. Either way, no babysitting.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4 — Before / after ========== -->
+  <section class="before-after">
+    <h2>Today vs. with ScriptKit.</h2>
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Today</th>
+          <th>With ScriptKit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Hooks</td>
+          <td>&ldquo;Stick around till the end&hellip;&rdquo;</td>
+          <td>A specific result in the first 3 seconds.</td>
+        </tr>
+        <tr>
+          <td>Posting mix</td>
+          <td>Based on vibes.</td>
+          <td>Calculated for your revenue stage.</td>
+        </tr>
+        <tr>
+          <td>Reposts</td>
+          <td>Whatever felt good.</td>
+          <td>Top 2 by save-rate &times; share-rate.</td>
+        </tr>
+        <tr>
+          <td>CTAs</td>
+          <td>&ldquo;Click if you&rsquo;re serious&rdquo;</td>
+          <td>Stage-appropriate. Never cringy.</td>
+        </tr>
+        <tr>
+          <td>Filming a batch</td>
+          <td>Film 30 scripts, ship 10.</td>
+          <td>Film 30, ship 30.</td>
+        </tr>
+        <tr>
+          <td>Install time</td>
+          <td>&mdash;</td>
+          <td>10 minutes, one import.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ========== SECTION 5 — Mid CTA ========== -->
+  <section class="cta-mid">
+    <h2>Same ask as the top.</h2>
+    <p>Email in. Zip out. 60 seconds.</p>
+    <form class="optin" method="post" action="/opt-in" autocomplete="on" novalidate>
+      <input type="hidden" name="source" value="mid">
+      <label for="email-mid" class="field-label">Your email</label>
+      <input id="email-mid" type="email" name="email" required placeholder="you@email.com"
+             autocomplete="email" inputmode="email" spellcheck="false"
+             aria-label="email">
+      <button type="submit" class="btn btn-primary">Send me the kit</button>
+      <p class="form-reassurance">No spam. Unsubscribe one click.</p>
+    </form>
+  </section>
+
+  <!-- ========== SECTION 6 — Who it's for / who skips ========== -->
+  <section class="who">
+    <h2>Built for one specific person.</h2>
+    <div class="who-grid">
+      <div>
+        <h3>You&rsquo;ll get the most out of it if:</h3>
+        <ul class="check">
+          <li>You&rsquo;re already posting short-form and watching half your videos die under 1k views.</li>
+          <li>You write scripts in Claude / GPT / Ollama and want the model to stop you from producing slop, not just write more of it.</li>
+          <li>You&rsquo;ve tried an AI script tool and felt like it wasted more time than it saved.</li>
+          <li>You can read Python &mdash; or you&rsquo;ll let your AI read it for you. Same thing.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Skip it if:</h3>
+        <ul class="x">
+          <li>You haven&rsquo;t figured out your audience or offer. ScriptKit is a multiplier, not a substitute.</li>
+          <li>You want a magic button. You still have to film.</li>
+          <li>You don&rsquo;t write code and don&rsquo;t want to. It&rsquo;s six small Python files. That&rsquo;s the deal.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 7 — "What's actually in the zip" ========== -->
+  <section class="bundle">
+    <h2>What&rsquo;s actually in the zip.</h2>
+    <p class="sub">13&hairsp;kb. 8 files. Each does one job. All standalone &mdash; no PyPI dependencies, no LLM lock-in.</p>
+
+    <div class="files">
+      <article class="file">
+        <h3>frameworks.py</h3>
+        <p>Tells you what to post this week.</p>
+<pre class="demo">mix_for(75_000, "coaching")
+# FunnelMix(top=0.30, middle=0.55, bottom=0.15)
+
+mix_for(75_000, "product")
+# FunnelMix(top=0.25, middle=0.10, bottom=0.65)</pre>
+        <p>Five business types. Switch one parameter, get a different mix.</p>
+      </article>
+
+      <article class="file">
+        <h3>anti_hook.py</h3>
+        <p>Catches the 10 worst hook patterns before they hit the shot list.</p>
+<pre class="demo">is_anti_hook("Stick around till the end")
+# (True, 'delays the value; audience tunes out')</pre>
+        <p>Contraction-aware. Drop in as the last gate of any pipeline.</p>
+      </article>
+
+      <article class="file">
+        <h3>repost_score.py</h3>
+        <p>Surfaces the 2 winners from the last quarter.</p>
+<pre class="demo">candidates = [p for p in posts if is_eligible(p)]
+candidates.sort(key=score, reverse=True)
+top_two = candidates[:2]</pre>
+        <p>60-day minimum age, 90-day cooldown, save-rate floor &mdash; all enforced.</p>
+      </article>
+
+      <article class="file">
+        <h3>script_prompt.md</h3>
+        <p>Paste into Claude / GPT / Ollama / Gemini / Qwen as the system prompt. Returns strict JSON: <code>hook</code>, <code>body</code>, <code>ending</code>, <code>cta</code>, <code>full</code>, <code>notes</code>. Parse it directly in your agent.</p>
+      </article>
+
+      <article class="file">
+        <h3>ad_prompt.md</h3>
+        <p>Same portable Markdown, tuned for paid traffic. Flags Meta-prohibited claims in <code>compliance_notes</code> automatically.</p>
+      </article>
+
+      <article class="file">
+        <h3>cta_templates.json</h3>
+        <p>CTAs by funnel stage. TOF: empty (the content does the selling). MOF: save / share / Manychat keyword. BOF: free-thing route. Never &ldquo;buy now&rdquo;.</p>
+      </article>
+    </div>
+
+    <p class="sub-note">Plus <code>README.md</code> + <code>LICENSE</code>. MIT &mdash; fork, embed, ship it.</p>
+  </section>
+
+  <!-- ========== SECTION 7.5 — The free course ========== -->
+  <section class="course-promo">
+    <h2>Or read the free course first.</h2>
+    <p class="sub">Ten short lessons. ~5 minutes each. Each one teaches one problem and shows the ScriptKit file that solves it. No email required to read &mdash; just click.</p>
+
+    <ol class="lesson-index">
+      <li><a href="/course/01-most-of-what-you-film-flops"><span class="num">01</span> Most of what you film flops. Here&rsquo;s why.</a></li>
+      <li><a href="/course/02-the-five-seconds"><span class="num">02</span> The five seconds that decide if anyone watches.</a></li>
+      <li><a href="/course/03-stop-posting-all-hooks"><span class="num">03</span> Stop posting all hooks. Stop posting all asks.</a></li>
+      <li><a href="/course/04-write-less-say-more"><span class="num">04</span> How to write less, say more.</a></li>
+      <li><a href="/course/05-cta-that-doesnt-kill"><span class="num">05</span> The CTA that doesn&rsquo;t kill your engagement.</a></li>
+      <li><a href="/course/06-the-two-old-posts"><span class="num">06</span> The 2 old posts worth reposting (and the 200 that aren&rsquo;t).</a></li>
+      <li><a href="/course/07-llm-stop-sounding-like-llm"><span class="num">07</span> Getting an LLM to stop sounding like an LLM.</a></li>
+      <li><a href="/course/08-ads-without-sounding"><span class="num">08</span> Ads without sounding like an ad.</a></li>
+      <li><a href="/course/09-reach-craters-week-off"><span class="num">09</span> Why your reach craters when you take a week off.</a></li>
+      <li><a href="/course/10-the-agent-that-runs"><span class="num">10</span> Building the agent that runs without you.</a></li>
+    </ol>
+
+    <p class="course-cta-line"><a href="/course" class="course-cta-link">Start with lesson 1 →</a></p>
+  </section>
+
+  <!-- ========== SECTION 8 — FAQ ========== -->
+  <section class="faq">
+    <h2>Common questions.</h2>
+
+    <details>
+      <summary>Why an email gate?</summary>
+      <p>So I can send a 5-day walkthrough afterward &mdash; short, one email per day, showing how each file solves one specific problem. Nothing for sale at the end. If you don&rsquo;t want even the first email, this isn&rsquo;t for you.</p>
+    </details>
+
+    <details>
+      <summary>Why not just use ChatGPT directly?</summary>
+      <p>You can &mdash; and a lot of people do, and they end up with the script-generation problems ScriptKit is built to catch. Vanilla GPT will happily write you a hook that starts with &ldquo;In this video I&rsquo;ll show you&hellip;&rdquo; (anti-pattern #4 on the validator). It won&rsquo;t tell you what funnel mix to post this week. It won&rsquo;t score your reposts. The system prompt in <code>script_prompt.md</code> is the thing that makes any LLM &mdash; ChatGPT, Claude, Ollama &mdash; actually produce shippable short-form scripts.</p>
+    </details>
+
+    <details>
+      <summary>Can I see the code before I sign up?</summary>
+      <p>Yes &mdash; the <a href="/course/02-the-five-seconds">course lessons</a> show working code snippets from every file. Lesson 2 has the full <code>is_anti_hook()</code> function. Lesson 6 has <code>score()</code> + <code>is_eligible()</code>. If you read all 10 lessons you&rsquo;ve effectively seen 80% of what&rsquo;s in the zip. The opt-in gets you the rest packaged + the README + the LICENSE.</p>
+    </details>
+
+    <details>
+      <summary>Will it work with my stack?</summary>
+      <p>Python 3.11+. No exotic dependencies. The two prompt files are plain Markdown &mdash; they drop into Claude, GPT, Ollama, Gemini, Qwen, or anything with a system-prompt field.</p>
+    </details>
+
+    <details>
+      <summary>How long to wire it up?</summary>
+      <p>Under ten minutes if you&rsquo;ve used Python and an LLM API before. The README walks you through the import order; the welcome emails go file by file. Stuck? Reply &mdash; I read every email.</p>
+    </details>
+
+    <details>
+      <summary>What&rsquo;s the catch?</summary>
+      <p>No catch. The toolkit is free. The 5-email sequence sells nothing. If you want me to build an agent around it for your specific business later, I do that work &mdash; but you never have to engage with that to get value out of the kit.</p>
+    </details>
+
+    <details>
+      <summary>Does it work for products / SaaS / services too?</summary>
+      <p>Yes. The funnel calculator has tuned mixes for five business types: coaching, service, product, SaaS, info product. Hook validator and CTA templates are business-type-agnostic &mdash; they work on any short-form vertical content.</p>
+    </details>
+
+    <details>
+      <summary>Will you spam me?</summary>
+      <p>Five emails over five days. Then nothing &mdash; unless you reply. If you reply, I reply. Unsubscribe link in every email, one click.</p>
+    </details>
+
+    <details>
+      <summary>Can I share it?</summary>
+      <p>Point your friends at this page, not the zip. I want them on the list too.</p>
+    </details>
+  </section>
+
+  <!-- ========== SECTION 9 — Footer CTA ========== -->
+  <section class="cta-footer" id="footer-cta">
+    <h2>One last shot.</h2>
+    <p>It&rsquo;s free. It&rsquo;s one email. It catches the bad scripts before you film them.</p>
+    <form class="optin" method="post" action="/opt-in" autocomplete="on" novalidate>
+      <input type="hidden" name="source" value="footer">
+      <label for="email-footer" class="field-label">Your email</label>
+      <input id="email-footer" type="email" name="email" required placeholder="you@email.com"
+             autocomplete="email" inputmode="email" spellcheck="false"
+             aria-label="email">
+      <button type="submit" class="btn btn-primary">Send me the kit</button>
+      <p class="form-reassurance">No spam. Unsubscribe one click.</p>
+    </form>
+  </section>
+
+  <footer>
+    <p>
+      <a href="/privacy">privacy</a> &middot;
+      <a href="/unsubscribe">unsubscribe</a> &middot;
+      <a href="mailto:hi@mikee.ai">hi@mikee.ai</a>
+    </p>
+    <p class="tiny">ScriptKit &middot; made by Mike at <a href="https://mikee.ai">mikee.ai</a> &middot; reply to <a href="mailto:hi@mikee.ai">hi@mikee.ai</a> &middot; MIT</p>
+  </footer>
+
+</main>
+
+</body>
+</html>

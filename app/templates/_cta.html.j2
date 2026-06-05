@@ -1,0 +1,30 @@
+{#
+  Universal download-CTA partial. One source of truth for every opt-in form
+  across the site. Caller passes:
+    source     — e.g. "course-index", "lesson-04-brevity", "thanks", "404".
+                 Stored on the subscriber row so we can see what converts.
+    heading    — H2 above the form (default: "Send me ScriptKit (free).")
+    sub        — small line below the heading (default: short value reminder).
+    placement  — "hero" | "inline" | "footer" — controls visual weight.
+    button     — button label (default: "Send me ScriptKit (free)").
+#}
+{% set _heading   = heading   or "Send me ScriptKit." %}
+{% set _sub       = sub       or "Free. 13 kb. Works with any LLM. One email, then a 5-day walkthrough." %}
+{% set _placement = placement or "inline" %}
+{% set _button    = button    or "Send me ScriptKit (free)" %}
+{% set _source    = source    or "unknown" %}
+
+<section class="cta cta-{{ _placement }}">
+  <h2>{{ _heading }}</h2>
+  <p class="cta-sub">{{ _sub }}</p>
+  <form class="optin" method="post" action="/opt-in" autocomplete="on" novalidate>
+    <input type="hidden" name="source" value="{{ _source }}">
+    <input type="email" name="email" required placeholder="you@email.com"
+           autocomplete="email" inputmode="email" spellcheck="false"
+           aria-label="email">
+    <button type="submit" class="btn btn-primary">{{ _button }}</button>
+  </form>
+  <p class="microcopy">
+    One email. 5-day walkthrough. Unsubscribe one click. <a href="/privacy">Privacy</a>.
+  </p>
+</section>

@@ -1,0 +1,34 @@
+[Unit]
+Description=Viral Coach Agent landing site (FastAPI + uvicorn)
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+
+# --- EDIT THESE before installing ---
+User=mikeeshattuk
+Group=mikeeshattuk
+WorkingDirectory=/home/mikeeshattuk/viral-coach-site
+EnvironmentFile=/home/mikeeshattuk/viral-coach-site/.env
+ExecStart=/home/mikeeshattuk/viral-coach-site/.venv/bin/viral-coach-site
+
+Restart=on-failure
+RestartSec=3s
+KillSignal=SIGINT
+TimeoutStopSec=15s
+
+# Security hardening (sensible defaults)
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=read-only
+ReadWritePaths=/home/mikeeshattuk/viral-coach-site
+
+# Standard logs go to journal
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=viral-coach-site
+
+[Install]
+WantedBy=multi-user.target

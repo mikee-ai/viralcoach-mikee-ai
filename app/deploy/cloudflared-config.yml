@@ -1,0 +1,27 @@
+# cloudflared tunnel config for viralcoach.mikee.ai
+#
+# Install on the host machine:
+#   sudo apt install cloudflared        # or download from cloudflare.com/downloads
+#   cloudflared tunnel login
+#   cloudflared tunnel create viralcoach.mikee.ai
+#   cloudflared tunnel route dns viralcoach.mikee.ai viralcoach.mikee.ai
+#
+# Then drop this file at /etc/cloudflared/config.yml (or ~/.cloudflared/config.yml)
+# and run:
+#   sudo cloudflared service install
+#   sudo systemctl enable --now cloudflared
+
+tunnel: viralcoach.mikee.ai
+credentials-file: /etc/cloudflared/<TUNNEL-UUID>.json
+
+# Ingress rules — first match wins. Default rule at the bottom is required.
+ingress:
+  - hostname: viralcoach.mikee.ai
+    service: http://127.0.0.1:8088
+    originRequest:
+      noTLSVerify: true
+      connectTimeout: 10s
+      httpHostHeader: viralcoach.mikee.ai
+
+  # Reject everything else (so the tunnel can't be used for arbitrary hosts).
+  - service: http_status:404

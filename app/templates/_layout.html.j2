@@ -1,0 +1,66 @@
+{#
+  Shared HTML shell for course pages + secondary pages. The landing page
+  (static/index.html) doesn't use this — it's hand-crafted. Everything else
+  uses this to stay consistent.
+
+  Caller passes:
+    title         — <title> + og:title
+    description   — meta + og:description
+    body          — the main content (HTML)
+    cta_source    — source field for the FOOTER CTA (always present)
+    show_top_cta  — bool; if true, also render a CTA above the main body
+    top_cta_source — source for the top CTA (if shown)
+#}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:image" content="/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <a href="/" class="brand"><span class="brand-dot"></span>scriptkit</a>
+  <div class="topnav-right">
+    <a href="/course" class="topnav-link">course</a>
+    <a href="/#hero" class="btn btn-mini">get it free</a>
+  </div>
+</nav>
+
+<main class="page">
+  {% if show_top_cta %}
+    {% with source = top_cta_source or "page-top", placement = "inline-top" %}
+      {% include "_cta.html.j2" %}
+    {% endwith %}
+  {% endif %}
+
+  {{ body|safe }}
+
+  {% with source = cta_source or "page-footer", placement = "footer",
+          heading = "Get the whole toolkit now.",
+          sub = "Free. 13 kb. 6 files. Drops into any LLM." %}
+    {% include "_cta.html.j2" %}
+  {% endwith %}
+</main>
+
+<footer>
+  <p>
+    <a href="/">home</a> ·
+    <a href="/course">course</a> ·
+    <a href="/privacy">privacy</a> ·
+    <a href="/unsubscribe">unsubscribe</a> ·
+    <a href="mailto:hi@mikee.ai">hi@mikee.ai</a>
+  </p>
+  <p class="tiny">ScriptKit · made by <a href="https://mikee.ai">mikee.ai</a> · MIT</p>
+</footer>
+
+</body>
+</html>

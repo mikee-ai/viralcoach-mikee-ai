@@ -1,0 +1,23 @@
+services:
+  web:
+    build: .
+    container_name: viralcoach-mikee-ai
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8011:8088"
+    env_file:
+      - .env
+    volumes:
+      - ./bundle:/home/app/site/bundle:ro
+      - ./data:/home/app/site/data
+      # Mount static + templates for live edits — no rebuild needed for copy changes.
+      - ./app/static:/home/app/site/static:ro
+      - ./app/templates:/home/app/site/templates:ro
+      - ./course:/home/app/site/course:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8088/healthz', timeout=3).status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    networks: []
